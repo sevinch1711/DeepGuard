@@ -1,2 +1,3 @@
 - 2026-03-22: Update detection config
 - 2026-04-02: Update detection config
+- 2026-07-17: Update detection config
